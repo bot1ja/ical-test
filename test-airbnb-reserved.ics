@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+PRODID:-//Propidy test//Reserved duplication fixture//EN
+CALSCALE:GREGORIAN
+VERSION:2.0
+BEGIN:VEVENT
+DTSTAMP:20261210T150000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270108
+UID:propidy-test-reserved-001@propidy
+DESCRIPTION:Reservation URL: https://www.airbnb.com/hosting/reservations/details/HMTEST0001\nPhone Number (Last 4 Digits): 0001
+SUMMARY:Reserved
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T150000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270115
+UID:propidy-test-reserved-002@propidy
+DESCRIPTION:Reservation URL: https://www.airbnb.com/hosting/reservations/details/HMTEST0002\nPhone Number (Last 4 Digits): 0002
+SUMMARY:Reserved
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T150000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270122
+UID:propidy-test-reserved-003@propidy
+DESCRIPTION:Reservation URL: https://www.airbnb.com/hosting/reservations/details/HMTEST0003\nPhone Number (Last 4 Digits): 0003
+SUMMARY:Reserved
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T150000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270129
+UID:propidy-test-reserved-004@propidy
+DESCRIPTION:Reservation URL: https://www.airbnb.com/hosting/reservations/details/HMTEST0004\nPhone Number (Last 4 Digits): 0004
+SUMMARY:Reserved
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T150000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270205
+UID:propidy-test-reserved-005@propidy
+DESCRIPTION:Reservation URL: https://www.airbnb.com/hosting/reservations/details/HMTEST0005\nPhone Number (Last 4 Digits): 0005
+SUMMARY:Reserved
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T150000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270210
+UID:propidy-test-blocked-001@propidy
+SUMMARY:Airbnb (Not available)
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261210T150000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270219
+UID:propidy-test-vrbo-ana-001@propidy
+SUMMARY:Reserved - Ana
+END:VEVENT
+END:VCALENDAR
